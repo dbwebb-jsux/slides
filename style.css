@@ -118,3 +118,24 @@ p.small {
 .highlight {
     color: #fff;
 }
+
+.loop-line {
+    display: block;
+}
+
+.loop-line.active {
+    background-color: #f0db4f;
+    color: #323330;
+}
+
+.loop-state {
+    white-space: pre-wrap;
+}
+
+.loop-output {
+    font-size: 1.8em;
+}
+
+.loop-output.done {
+    color: #fff;
+}
