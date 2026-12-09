@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
     <title>jsux - kmom06</title>
 
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=2" />
     <script type="module" src="main.js" defer></script>
 </head>
 <body>
@@ -237,7 +237,7 @@ Svar:  Paris.</pre>
                 <div><pre class="loop-state"></pre></div>
             </div>
             <p class="loop-output"></p>
-            <p class="small loop-hint">Mellanslag eller klick: kör ett varv i loopen. Därför ser ni svaret skrivas ut ord för ord (streaming).</p>
+            <p class="small loop-hint">▶ Tryck mellanslag eller klicka på bilden: kör ett varv i loopen. Därför ser ni svaret skrivas ut ord för ord (streaming).</p>
         </div>
 
         <div class="slide fade-in">
@@ -447,12 +447,12 @@ Svar:  Paris.</pre>
             }
 
             const onKeyup = (event) => {
-                if (event.key === " ") {
+                if ((event.key === " " || event.code === "Space")) {
                     step();
                 }
             };
             const onKeydown = (event) => {
-                if (event.key === " ") {
+                if ((event.key === " " || event.code === "Space")) {
                     event.preventDefault();
                 }
             };
@@ -520,12 +520,12 @@ Svar:  Paris.</pre>
                 draw();
             };
             const onKeyup = (event) => {
-                if (event.key === " ") {
+                if ((event.key === " " || event.code === "Space")) {
                     next();
                 }
             };
             const onKeydown = (event) => {
-                if (event.key === " ") {
+                if ((event.key === " " || event.code === "Space")) {
                     event.preventDefault();
                 }
             };
