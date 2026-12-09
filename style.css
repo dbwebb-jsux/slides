@@ -100,3 +100,21 @@ a:hover {
     max-height: 45vh;
     object-fit: contain;
 }
+
+pre {
+    font-size: 1.4em;
+    line-height: 1.5;
+    background-color: #2b2c28;
+    border-left: 4px solid #f0db4f;
+    padding: 1rem 1.5rem;
+    margin-bottom: 2.1rem;
+    overflow: auto;
+}
+
+p.small {
+    font-size: 1.1em;
+}
+
+.highlight {
+    color: #fff;
+}
